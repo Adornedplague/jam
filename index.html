@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache">
+<title>Join the Jam</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #121212; color: #fff; text-align: center; padding: 25vh 16px; }
+  a { display: inline-block; background: #1db954; color: #000; padding: 18px 36px; border-radius: 40px; font-size: 22px; font-weight: 700; text-decoration: none; }
+</style>
+</head>
+<body>
+<h1>Join the Jam</h1>
+<p><strong>Queue it, don't skip it. Offenders will be punished.</strong></p>
+<a id="join" href="#" hidden>Open in Spotify</a>
+<p id="none">No Jam running right now.</p>
+
+<script>
+// PASTE YOUR NEW JAM LINK BETWEEN THE QUOTES
+const JAM_LINK = "";
+
+if (JAM_LINK.startsWith("https://")) {
+  const button = document.getElementById("join");
+  button.href = JAM_LINK;
+  button.hidden = false;
+  document.getElementById("none").hidden = true;
+}
+</script>
+</body>
+</html>
